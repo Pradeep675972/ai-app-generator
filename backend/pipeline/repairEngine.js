@@ -1,8 +1,3 @@
-/**
- * Stage 5: Repair Engine
- * Automatically fixes validation errors and inconsistencies
- */
-
 const repairSchemas = async (schemas, validationResult) => {
   try {
     if (validationResult.isValid) {

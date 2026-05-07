@@ -1,8 +1,3 @@
-/**
- * Stage 4: Validation
- * Validates schemas for consistency and completeness
- */
-
 const validateSchemas = (schemas) => {
   try {
     const errors = [];

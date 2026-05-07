@@ -1,8 +1,3 @@
-/**
- * Stage 1: Intent Extraction
- * Analyzes user prompt and extracts structured intent
- */
-
 const extractIntent = async (prompt) => {
   try {
     // TODO: Replace with OpenAI/Claude API call
