@@ -115,7 +115,7 @@ app.post("/generate", async (req, res) => {
     });
 
   } catch (error) {
-    console.error("❌ Pipeline Error:", error.message);
+    console.error("Pipeline Error:", error.message);
     return res.status(500).json({
       success: false,
       error: error.message,
